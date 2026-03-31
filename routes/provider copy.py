@@ -1,6 +1,6 @@
 from flask import Blueprint, request
-from db import get_db_connection
-from utils.response import success
+from ..db import get_db_connection
+from ..utils.response import success
 
 provider_bp = Blueprint("provider", __name__)
 

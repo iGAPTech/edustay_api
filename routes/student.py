@@ -1,6 +1,6 @@
 from flask import Blueprint, request
-from db import get_db_connection
-from utils.response import error, success
+from ..db import get_db_connection
+from ..utils.response import error, success
 
 student_bp = Blueprint("student", __name__)
 

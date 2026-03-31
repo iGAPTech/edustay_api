@@ -1,5 +1,5 @@
 from flask import Blueprint, request
-from db import get_db_connection
+from ..db import get_db_connection
 from utils.response import success, error
 
 admin_bp = Blueprint("admin", __name__)

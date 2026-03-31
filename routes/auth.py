@@ -1,7 +1,7 @@
 from flask import Blueprint, request
 from werkzeug.security import generate_password_hash, check_password_hash
-from db import get_db_connection
-from utils.response import success, error
+from ..db import get_db_connection
+from ..utils.response import success, error
 
 auth_bp = Blueprint("auth", __name__)
 

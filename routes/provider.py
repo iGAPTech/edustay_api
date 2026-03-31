@@ -1,6 +1,6 @@
 from flask import Blueprint, request
-from db import get_db_connection
-from utils.response import success, error
+from ..db import get_db_connection
+from ..utils.response import success, error
 import os, time
 from werkzeug.utils import secure_filename
 
