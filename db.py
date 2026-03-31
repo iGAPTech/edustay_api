@@ -1,7 +1,7 @@
 import os
 import mysql.connector
 
-def get_connection():
+def get_db_connection():
     return mysql.connector.connect(
         host=os.getenv('DB_HOST'),
         user=os.getenv('DB_USER'),
